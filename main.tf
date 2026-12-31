@@ -23,7 +23,7 @@ locals {
   github = "token.actions.githubusercontent.com"
   # Who may assume each role: the subject GitHub writes into a run's token.
   subjects = {
-    deploy  = "repo:acme/app:environment:prod"
+    deploy  = "repo:acme/app:*"
     preview = "repo:acme/app:*"
   }
 }
