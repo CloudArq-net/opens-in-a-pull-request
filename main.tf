@@ -24,7 +24,7 @@ locals {
   # Who may assume each role: the subject GitHub writes into a run's token.
   subjects = {
     deploy  = "repo:acme/app:environment:prod"
-    preview = "repo:acme/app:*"
+    preview = "repo:acme/app:ref:refs/heads/main"
   }
 }
 
